@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">Hi 👋! My name is Satria</h2>
+<h1 data-importer="text" align="center">Hi 👋! My name is Satria</h1>
 
 ###
 
@@ -22,8 +22,6 @@
 </div>
 
 ###
-
-<br clear="both">
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dazhsmh/dazhsmh/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
