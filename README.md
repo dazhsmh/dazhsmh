@@ -3,7 +3,7 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=dazhsmh&locale=en&mode=weekly&theme=highcontrast&hide_border=true&border_radius=5" height="150" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=dazhsmh&locale=en&mode=weekly&theme=highcontrast&hide_border=true&border_radius=5" height="150" alt="streak graph" /> <br>
   <img src="https://raw.githubusercontent.com/dazhsmh/dazhsmh/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=highcontrast&hide_border=true" height="150" alt="languages graph"  />
 </div>
 
@@ -36,17 +36,3 @@
 </picture>
 
 ###
-<!--
-**dazhsmh/dazhsmh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
