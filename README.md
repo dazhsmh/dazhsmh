@@ -2,7 +2,10 @@
 
 ###
 
-![terumikami](img/terumikami.gif)  
+<p align="center">
+  <img src="img/terumikami.gif" alt="terumikami" />
+</p>
+
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
