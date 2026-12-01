@@ -1,5 +1,3 @@
-<h1 data-importer="text" align="center">Hi! My name is Satria</h1>
-
 ###
 
 <p align="center">
