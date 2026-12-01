@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="center">Hi 👋! My name is Satria</h2>
+<h2 data-importer="text" align="center">Hi 👋! My name is Satria</h2>
 
 ###
 
@@ -16,6 +16,13 @@
 
 ###
 
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=dazhsmh&locale=en&mode=weekly&theme=highcontrast&hide_border=true&border_radius=5" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/dazhsmh/dazhsmh/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=highcontrast&hide_border=true" height="150" alt="languages graph"  />
+</div>
+
+###
+
 <br clear="both">
 
 <picture data-importer="pacman">
@@ -23,12 +30,5 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dazhsmh/dazhsmh/pacman-output/galaga-contribution-graph.svg?game=galaga">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/dazhsmh/dazhsmh/pacman-output/galaga-contribution-graph.svg?game=galaga">
 </picture>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=dazhsmh&locale=en&mode=weekly&theme=highcontrast&hide_border=true&border_radius=5" height="150" alt="streak graph" /> <br>
-  <img src="https://raw.githubusercontent.com/dazhsmh/dazhsmh/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=highcontrast&hide_border=true" height="150" alt="languages graph"  />
-</div>
 
 ###
