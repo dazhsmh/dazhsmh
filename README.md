@@ -3,9 +3,8 @@
 ###
 
 <p align="center">
-  <img src="img/terumikami.gif" alt="terumikami" />
+  <img src="img/terumikami.gif" alt="terumikami" width="150" />
 </p>
-
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
